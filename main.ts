@@ -8,7 +8,7 @@ Pak Darma membuka payung itu. Di balik kain merah yang pudar, tertulis nama yang
 
 Tangannya gemetar. Jarum dan benang menari. Malam itu, saat jahitan terakhir selesai, payung merah itu terbuka sendiri — dan hujan di luar berhenti, seolah langit akhirnya mengizinkan seseorang pulang.
 
-Gadis itu tersenyum. "Terima kasih, Ayah."`;
+Gadis itu tersenyum, air mata menetes di pipinya. "Terima kasih, Ayah."`;
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", STORY, "utf8");
